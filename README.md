@@ -101,6 +101,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [NoCloudFiles](https://nocloudfiles.com/) - Select contacts from a vCard backup, convert shifts to calendar events, and clean CSV files locally in the browser.
 - [Tools Without AI](https://toolswithoutai.com/) - Large collection of client-side image, PDF, data, developer, text, color, Markdown, and SEO utilities.
 - [useonlinetools](https://useonlinetools.com/) - Open-source browser utilities for PDF, image, developer, and conversion tasks with no file uploads.
+- [UtilNest](https://utilnest.in/) - Browser-local PDF, image, and calculator tools, including photo and signature resizers for Indian exam forms, with no file uploads or account.
 
 ## Contributing
 
